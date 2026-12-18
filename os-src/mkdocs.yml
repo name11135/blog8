@@ -5,10 +5,10 @@ site_author: BLOG 8
 site_url: https://blog8.cc.cd/os/
 site_dir: ../dist/os
 
-# 仓库配置（源码来自 X-Gen-Lab/knowledge-os）
-repo_name: X-Gen-Lab/knowledge-os
-repo_url: https://github.com/X-Gen-Lab/knowledge-os
-edit_uri: edit/main/knowledge/
+# 仓库配置（BLOG 8 已迁入的知识库源码）
+repo_name: BLOG 8 · 工程师知识库
+repo_url: https://github.com/name11135/blog8
+edit_uri: edit/main/os-src/knowledge/
 
 # 排除不需要构建的目录
 exclude_docs: |
@@ -145,8 +145,8 @@ extra:
       link: https://blog8.cc.cd/rss.xml
       name: BLOG 8 RSS
     - icon: fontawesome/brands/github
-      link: https://github.com/X-Gen-Lab/knowledge-os
-      name: GitHub 源码
+      link: https://github.com/name11135/blog8/tree/main/os-src/knowledge
+      name: BLOG 8 知识库源码
   copyright: Copyright &copy; 2026 BLOG 8 · 工程师知识库
 
 # 额外 CSS
