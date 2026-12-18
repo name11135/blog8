@@ -1,0 +1,25 @@
+/rss.xml
+  Content-Type: application/xml; charset=utf-8
+
+/sitemap-index.xml
+  Content-Type: application/xml; charset=utf-8
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/os/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/os/search/*
+  Cache-Control: public, max-age=3600
+
+/os/*.html
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

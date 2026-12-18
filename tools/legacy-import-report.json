@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "2026-08-15-knowledge-os",
+    "title": "Knowledge OS 知识库",
+    "published": "2026-08-15",
+    "category": "知识库",
+    "tags": [],
+    "images": 0,
+    "markdown_chars": 97,
+    "file": "src\\content\\posts\\2026-08-15-knowledge-os.md"
+  },
+  {
+    "slug": "2026-08-12-ptc",
+    "title": "PTC送样测试",
+    "published": "2026-08-12",
+    "category": "嵌入式",
+    "tags": [],
+    "images": 31,
+    "markdown_chars": 12001,
+    "file": "src\\content\\posts\\2026-08-12-ptc.md"
+  },
+  {
+    "slug": "2026-08-06-8kw",
+    "title": "8kw测试方法",
+    "published": "2026-08-06",
+    "category": "嵌入式",
+    "tags": [],
+    "images": 31,
+    "markdown_chars": 12001,
+    "file": "src\\content\\posts\\2026-08-06-8kw.md"
+  },
+  {
+    "slug": "2026-07-28-",
+    "title": "自我记录",
+    "published": "2026-07-28",
+    "category": "嵌入式",
+    "tags": [],
+    "images": 63,
+    "markdown_chars": 4551,
+    "file": "src\\content\\posts\\2026-07-28-.md"
+  },
+  {
+    "slug": "2026-07-28--1",
+    "title": "自我学习记录",
+    "published": "2026-07-28",
+    "category": "嵌入式",
+    "tags": [],
+    "images": 94,
+    "markdown_chars": 29834,
+    "file": "src\\content\\posts\\2026-07-28--1.md"
+  },
+  {
+    "slug": "2026-07-28-adc",
+    "title": "ADC采集流程",
+    "published": "2026-07-28",
+    "category": "嵌入式",
+    "tags": [
+      "#工作"
+    ],
+    "images": 41,
+    "markdown_chars": 8057,
+    "file": "src\\content\\posts\\2026-07-28-adc.md"
+  },
+  {
+    "slug": "2026-07-28-uds",
+    "title": "UDS服务理解",
+    "published": "2026-07-28",
+    "category": "嵌入式",
+    "tags": [
+      "#嵌入式"
+    ],
+    "images": 1,
+    "markdown_chars": 31542,
+    "file": "src\\content\\posts\\2026-07-28-uds.md"
+  },
+  {
+    "slug": "welcome",
+    "title": "欢迎来到 BLOG 8",
+    "published": "2026-07-27",
+    "category": "随笔",
+    "tags": [
+      "#博客",
+      "#生活"
+    ],
+    "images": 0,
+    "markdown_chars": 246,
+    "file": "src\\content\\posts\\welcome.md"
+  },
+  {
+    "slug": "static-blog",
+    "title": "为什么个人博客值得自己搭一遍",
+    "published": "2026-07-25",
+    "category": "实践",
+    "tags": [
+      "#博客",
+      "#独立站"
+    ],
+    "images": 0,
+    "markdown_chars": 365,
+    "file": "src\\content\\posts\\static-blog.md"
+  },
+  {
+    "slug": "small-tools",
+    "title": "让工具安静地服务于生活",
+    "published": "2026-07-18",
+    "category": "工具",
+    "tags": [
+      "#工具",
+      "#效率",
+      "#生活"
+    ],
+    "images": 0,
+    "markdown_chars": 144,
+    "file": "src\\content\\posts\\small-tools.md"
+  }
+]

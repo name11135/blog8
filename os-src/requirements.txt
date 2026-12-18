@@ -1,0 +1,5 @@
+# MkDocs Material + plugins used by BLOG 8 /os/ build
+mkdocs-material>=9.5,<10
+pymdown-extensions>=10.3
+mkdocs-awesome-pages-plugin>=2.9
+jieba>=0.42.1
